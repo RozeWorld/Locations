@@ -1,0 +1,11 @@
+name: Locations
+version: '${version}'
+main: com.roseworld.Locations
+api-version: '26.3'
+depend: [RoseKingdom]
+commands:
+  locations:
+    aliases: [loc, l]
+    description: Manage saved coordinates
+  xyz:
+    description: Share coordinates
